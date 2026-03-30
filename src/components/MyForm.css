@@ -1,0 +1,26 @@
+.DescriptionTextArea {
+  border: 1px solid #c61313;
+}
+.submit-wrapper{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  border: 1px solid #4313c6;
+}
+
+.my-custom-button{
+  background-color: #4313c6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.btn-primary-custom {
+  background-color: #7c64be;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
